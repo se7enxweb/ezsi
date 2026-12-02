@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/ezsi",
     "description": "eZ Publish Legacy Extension for server/edge side include functionality usable as template blocks",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "license": "GPL-2.0-or-later",
     "authors": [
         {
@@ -11,12 +11,13 @@
     ],
     "minimum-stability": "dev",
     "require": {
-        "se7enxweb/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "replace": {
         "se7enxweb/ezsi-ls": "self.version"
     },
     "extra": {
+        "exponential-extension-name": "ezsi",
         "ezpublish-legacy-extension-name": "ezsi"
     }
 }
