@@ -17,6 +17,7 @@
         "se7enxweb/ezsi-ls": "self.version"
     },
     "extra": {
+        "exponential": { "status": "approved" },
         "exponential-extension-name": "ezsi",
         "ezpublish-legacy-extension-name": "ezsi"
     }
